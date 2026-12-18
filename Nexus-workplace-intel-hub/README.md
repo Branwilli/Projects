@@ -63,7 +63,6 @@ Nexus-workplace-intel-hub/
 │       └── components.js     MessageBubble, AgentCard, StatusBadge, ErrorBanner, ...
 ├── server/
 │   └── index.js              /health and /api/chat, agent system prompts
-├── docs/                     Requirements, process map, UAT, SRS, SDS
 ├── package.json              Root scripts (install:all, dev, build, start)
 └── .gitignore
 ```
